@@ -4,6 +4,9 @@
 
 <br/><br/>
 
+<a href="https://www.linkedin.com/in/kirtan-kachhiya-b9351730a">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 <a href="https://github.com/kirtan061?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-24%2B-0E4D47?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
 </a>
@@ -104,6 +107,21 @@ I'm **Kirtan Kachhiya** (`@kirtan061`), a Full-Stack Developer focused on buildi
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Skyline" width="100%" />
+</div>
+
+---
+
+## Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/kirtan-kachhiya-b9351730a">
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+</a>
+<a href="https://github.com/kirtan061">
+  <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+</a>
+
 </div>
 
 ---
