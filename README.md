@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://github.com/kirtan061?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-24%2B-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Repositories-30%2B-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Repositories" />
 </a>
 <a href="https://github.com/kirtan061?tab=stars">
   <img src="https://img.shields.io/badge/Stars-24%2B-1E1B4B?style=for-the-badge&logo=apachespark&logoColor=C4B5FD" alt="Stars" />
@@ -19,7 +19,40 @@
 
 ---
 
-## Featured Engineering Work
+## Live Deployed Web Apps
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://kirtan061.github.io/devpulse-ai-reviewer/">
+          <img src="./assets/card-devpulse.svg" alt="DevPulse AI PR Reviewer" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://kirtan061.github.io/finsight-wealth-tracker/">
+          <img src="./assets/card-finsight.svg" alt="FinSight Wealth Tracker" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://kirtan061.github.io/api-studio-playground/">
+          <img src="./assets/card-apistudio.svg" alt="API Studio Playground" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://kirtan061.github.io/aether-mobile-cloud/">
+          <img src="./assets/card-aether.svg" alt="Aether Mobile Cloud" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## Full-Stack Engineering Projects
 
 <div align="center">
   <table>
@@ -37,18 +70,28 @@
     </tr>
     <tr>
       <td width="50%" align="center">
-        <a href="https://github.com/kirtan061/aether-mobile-cloud">
-          <img src="./assets/card-aether.svg" alt="Aether Mobile Cloud" width="100%" />
+        <a href="https://github.com/kirtan061/logistic-hub">
+          <img src="./assets/card-logistic.svg" alt="Logistic Hub Platform" width="100%" />
         </a>
       </td>
       <td width="50%" align="center">
-        <a href="https://github.com/kirtan061/logistic-hub">
-          <img src="./assets/card-logistic.svg" alt="Logistic Hub Platform" width="100%" />
+        <a href="https://github.com/kirtan061?tab=repositories">
+          <img src="https://img.shields.io/badge/Explore_All_30%2B_Repositories-%E2%86%92-0B1120?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Explore All Repositories" />
         </a>
       </td>
     </tr>
   </table>
 </div>
+
+| Project | Stack | Source | Live Demo |
+| :--- | :--- | :--- | :--- |
+| **DevPulse AI PR Reviewer** | React, Vite, Python, FastAPI | [Repo](https://github.com/kirtan061/devpulse-ai-reviewer) | [Live App](https://kirtan061.github.io/devpulse-ai-reviewer/) |
+| **FinSight Wealth Tracker** | React, Vite, Tailwind CSS | [Repo](https://github.com/kirtan061/finsight-wealth-tracker) | [Live App](https://kirtan061.github.io/finsight-wealth-tracker/) |
+| **API Studio Playground** | React, REST, JSON, cURL | [Repo](https://github.com/kirtan061/api-studio-playground) | [Live App](https://kirtan061.github.io/api-studio-playground/) |
+| **Aether Mobile Cloud** | HTML5, CSS3, JS, ADB | [Repo](https://github.com/kirtan061/aether-mobile-cloud) | [Live App](https://kirtan061.github.io/aether-mobile-cloud/) |
+| **PassDrive Academy** | React Monorepo, Django, PostgreSQL | [Repo](https://github.com/kirtan061/passdrive) | Full-Stack |
+| **AI Practical Viva** | Python, AI/LLM, React + TS | [Repo](https://github.com/kirtan061/ai-practical-viva-generator) | Full-Stack |
+| **Logistic Hub** | PHP 8.3, SQLite/MySQL, MVC | [Repo](https://github.com/kirtan061/logistic-hub) | Full-Stack |
 
 ---
 
