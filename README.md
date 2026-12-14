@@ -22,7 +22,32 @@
 ## Featured Engineering Work
 
 <div align="center">
-  <img src="./assets/featured-projects.svg" alt="Featured Projects Bento Grid" width="100%" />
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/kirtan061/passdrive">
+          <img src="./assets/card-passdrive.svg" alt="PassDrive Driving Academy" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/kirtan061?tab=repositories">
+          <img src="./assets/card-viva-ai.svg" alt="AI Practical Viva Generator" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/kirtan061?tab=repositories">
+          <img src="./assets/card-aether.svg" alt="Aether Mobile Cloud" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/kirtan061?tab=repositories">
+          <img src="./assets/card-logistic.svg" alt="Logistic Hub Platform" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
