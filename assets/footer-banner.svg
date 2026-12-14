@@ -1,0 +1,28 @@
+<svg width="850" height="104" viewBox="0 0 850 104" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="850" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1D21"/>
+      <stop offset="100%" stop-color="#0B2E2B"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+  </defs>
+  <rect width="850" height="104" rx="14" fill="url(#footBg)"/>
+  <rect x="0.75" y="0.75" width="848.5" height="102.5" rx="13.25" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M0 32 C 170 6, 310 56, 480 28 C 650 0, 740 46, 850 22" stroke="url(#waveStroke)" stroke-opacity="0.55" stroke-width="2" fill="none">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0 32 C 170 6, 310 56, 480 28 C 650 0, 740 46, 850 22;
+              M0 24 C 190 50, 330 8, 500 36 C 670 60, 750 14, 850 34;
+              M0 32 C 170 6, 310 56, 480 28 C 650 0, 740 46, 850 22"/>
+  </path>
+  <text x="425" y="64" text-anchor="middle" fill="#F1F5F9" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="0.02em">
+    Clean Code  •  Scalable Architecture  •  Continuous Learning
+  </text>
+  <text x="425" y="84" text-anchor="middle" fill="#94A3B8" font-family="Consolas, ui-monospace, monospace" font-size="11.5">
+    github.com/kirtan061
+  </text>
+</svg>

@@ -1,0 +1,96 @@
+<svg width="850" height="240" viewBox="0 0 850 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="850" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1920"/>
+      <stop offset="100%" stop-color="#0B2E2B"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 40) rotate(35) scale(360 190)">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(730 195) rotate(-25) scale(320 160)">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="60" y1="0" x2="790" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#2DD4BF" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#EAB308" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EAB308" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="850" height="240" rx="18" fill="url(#bgGrad)"/>
+  <rect width="850" height="240" rx="18" fill="url(#grid)"/>
+  <rect width="850" height="240" rx="18" fill="url(#glowLeft)"/>
+  <rect width="850" height="240" rx="18" fill="url(#glowRight)"/>
+  <rect x="0.75" y="0.75" width="848.5" height="238.5" rx="17.25" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Subtle animated wave ribbon -->
+  <path d="M0 198 C 180 162, 340 225, 520 185 C 660 154, 760 192, 850 172 L 850 240 L 0 240 Z" fill="#14B8A6" fill-opacity="0.06">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 198 C 180 162, 340 225, 520 185 C 660 154, 760 192, 850 172 L 850 240 L 0 240 Z;
+              M0 184 C 170 218, 360 160, 540 196 C 680 222, 760 164, 850 186 L 850 240 L 0 240 Z;
+              M0 198 C 180 162, 340 225, 520 185 C 660 154, 760 192, 850 172 L 850 240 L 0 240 Z"/>
+  </path>
+
+  <!-- Status pill -->
+  <g transform="translate(46, 36)">
+    <rect width="234" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="18" cy="14" r="4.5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="18.5" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.06em">
+      BUILDING FULL-STACK &amp; AI APPS
+    </text>
+  </g>
+
+  <!-- Handle pill -->
+  <g transform="translate(680, 36)">
+    <rect width="124" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+    <text x="62" y="18.5" text-anchor="middle" fill="#FDE68A" font-family="Consolas, ui-monospace, monospace" font-size="12" font-weight="700">
+      @kirtan061
+    </text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="46" y="114" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.02em">
+    Kirtan Kachhiya
+  </text>
+
+  <!-- Subtitle -->
+  <text x="48" y="146" fill="#94A3B8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16" font-weight="500">
+    Full-Stack Developer  •  React &amp; Vite Monorepos  •  Django &amp; PostgreSQL  •  Python &amp; AI
+  </text>
+
+  <!-- Gradient divider -->
+  <rect x="46" y="168" width="758" height="1.5" fill="url(#accentLine)"/>
+
+  <!-- Bottom tech strip -->
+  <g transform="translate(46, 186)" font-family="Consolas, ui-monospace, monospace" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="74" height="26" rx="7" fill="#0F2928" stroke="#14B8A6" stroke-opacity="0.4"/>
+    <text x="37" y="17" text-anchor="middle" fill="#5EEAD4">Python</text>
+
+    <rect x="86" y="0" width="70" height="26" rx="7" fill="#0F2928" stroke="#14B8A6" stroke-opacity="0.4"/>
+    <text x="121" y="17" text-anchor="middle" fill="#5EEAD4">React</text>
+
+    <rect x="168" y="0" width="74" height="26" rx="7" fill="#0F2928" stroke="#14B8A6" stroke-opacity="0.4"/>
+    <text x="205" y="17" text-anchor="middle" fill="#5EEAD4">Django</text>
+
+    <rect x="254" y="0" width="94" height="26" rx="7" fill="#1F1B0E" stroke="#EAB308" stroke-opacity="0.45"/>
+    <text x="301" y="17" text-anchor="middle" fill="#FDE047">PostgreSQL</text>
+
+    <rect x="360" y="0" width="84" height="26" rx="7" fill="#1F1B0E" stroke="#EAB308" stroke-opacity="0.45"/>
+    <text x="402" y="17" text-anchor="middle" fill="#FDE047">Tailwind</text>
+
+    <rect x="456" y="0" width="66" height="26" rx="7" fill="#111827" stroke="#64748B" stroke-opacity="0.5"/>
+    <text x="489" y="17" text-anchor="middle" fill="#E2E8F0">Java</text>
+
+    <rect x="534" y="0" width="74" height="26" rx="7" fill="#111827" stroke="#64748B" stroke-opacity="0.5"/>
+    <text x="571" y="17" text-anchor="middle" fill="#E2E8F0">Cloud</text>
+  </g>
+</svg>
