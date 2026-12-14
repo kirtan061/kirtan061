@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Kirtan Kachhiya — Full-Stack & AI Engineer" width="100%" />
+<img src="./assets/hero-banner-v2.svg" alt="Kirtan Kachhiya — Full-Stack & AI Engineer" width="100%" />
 
 <br/><br/>
 

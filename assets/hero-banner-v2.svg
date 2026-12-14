@@ -1,0 +1,141 @@
+<svg width="900" height="280" viewBox="0 0 900 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#091E2C"/>
+    </linearGradient>
+    <radialGradient id="aurora1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 60) rotate(25) scale(360 180)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 210) rotate(-20) scale(340 190)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 30) rotate(10) scale(260 120)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#A5F3FC"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="900" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.65"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Base & Aurora -->
+  <rect width="900" height="280" rx="20" fill="url(#bg)"/>
+  <rect width="900" height="280" rx="20" fill="url(#dots)"/>
+  <rect width="900" height="280" rx="20" fill="url(#aurora1)"/>
+  <rect width="900" height="280" rx="20" fill="url(#aurora2)"/>
+  <rect width="900" height="280" rx="20" fill="url(#aurora3)"/>
+  <rect x="1" y="1" width="898" height="278" rx="19" stroke="url(#borderGlow)" stroke-width="1.5"/>
+
+  <!-- Animated background waves -->
+  <path d="M0 232 C 180 185, 380 265, 570 212 C 720 170, 810 218, 900 192 L 900 280 L 0 280 Z" fill="#22D3EE" fill-opacity="0.06">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M0 232 C 180 185, 380 265, 570 212 C 720 170, 810 218, 900 192 L 900 280 L 0 280 Z;
+              M0 208 C 200 250, 410 180, 600 228 C 740 260, 820 185, 900 214 L 900 280 L 0 280 Z;
+              M0 232 C 180 185, 380 265, 570 212 C 720 170, 810 218, 900 192 L 900 280 L 0 280 Z"/>
+  </path>
+  <path d="M0 245 C 210 215, 420 272, 630 226 C 770 196, 840 238, 900 218 L 900 280 L 0 280 Z" fill="#8B5CF6" fill-opacity="0.07">
+    <animate attributeName="d" dur="13s" repeatCount="indefinite"
+      values="M0 245 C 210 215, 420 272, 630 226 C 770 196, 840 238, 900 218 L 900 280 L 0 280 Z;
+              M0 224 C 220 264, 430 202, 640 246 C 770 272, 840 210, 900 234 L 900 280 L 0 280 Z;
+              M0 245 C 210 215, 420 272, 630 226 C 770 196, 840 238, 900 218 L 900 280 L 0 280 Z"/>
+  </path>
+
+  <!-- Floating particles -->
+  <circle cx="635" cy="64" r="2.5" fill="#22D3EE" fill-opacity="0.7">
+    <animate attributeName="cy" values="64;52;64" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="815" cy="96" r="2" fill="#C4B5FD" fill-opacity="0.8">
+    <animate attributeName="cy" values="96;110;96" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="560" cy="215" r="2" fill="#34D399" fill-opacity="0.7">
+    <animate attributeName="cy" values="215;200;215" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Left Monogram Emblem -->
+  <g transform="translate(48, 42)">
+    <rect width="58" height="58" rx="15" fill="#0F172A" stroke="url(#borderGlow)" stroke-width="1.5"/>
+    <text x="29" y="38" text-anchor="middle" fill="url(#nameGrad)" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="24" font-weight="900" letter-spacing="-0.03em">KK</text>
+  </g>
+
+  <!-- Live Status Badge -->
+  <g transform="translate(122, 46)">
+    <rect width="268" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="18" cy="14" r="4.5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="18.5" fill="#E2E8F0" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em">
+      FULL-STACK &amp; AI ENGINEER
+    </text>
+  </g>
+
+  <!-- Main Name -->
+  <text x="48" y="150" fill="url(#nameGrad)" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="44" font-weight="900" letter-spacing="-0.03em">
+    Kirtan Kachhiya
+  </text>
+
+  <!-- Subtitle -->
+  <text x="50" y="182" fill="#94A3B8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="15.5" font-weight="500">
+    React Monorepos  •  Django REST APIs  •  Intelligent AI Systems
+  </text>
+
+  <!-- Animated Terminal Prompt Pill -->
+  <g transform="translate(48, 208)">
+    <rect width="465" height="36" rx="10" fill="#0A0F1E" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="18" cy="18" r="4" fill="#EF4444"/>
+    <circle cx="32" cy="18" r="4" fill="#F59E0B"/>
+    <circle cx="46" cy="18" r="4" fill="#10B981"/>
+    <text x="66" y="22.5" fill="#38BDF8" font-family="Consolas, ui-monospace, monospace" font-size="12.5" font-weight="700">
+      kirtan061@dev:~$
+    </text>
+    <text x="192" y="22.5" fill="#E2E8F0" font-family="Consolas, ui-monospace, monospace" font-size="12.5">
+      ship --stack react,django,ai
+    </text>
+    <rect x="424" y="11" width="8" height="15" rx="1.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Right Floating Code Card -->
+  <g transform="translate(568, 42)">
+    <rect width="284" height="196" rx="16" fill="#0B1120" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="0" y="0" width="284" height="32" rx="16" fill="#111827"/>
+    <rect x="0" y="16" width="284" height="16" fill="#111827"/>
+    <text x="16" y="21" fill="#94A3B8" font-family="Consolas, ui-monospace, monospace" font-size="11" font-weight="700">
+      developer.config.ts
+    </text>
+    <text x="18" y="58" fill="#C4B5FD" font-family="Consolas, ui-monospace, monospace" font-size="11.5">const</text>
+    <text x="58" y="58" fill="#38BDF8" font-family="Consolas, ui-monospace, monospace" font-size="11.5">kirtan</text>
+    <text x="106" y="58" fill="#94A3B8" font-family="Consolas, ui-monospace, monospace" font-size="11.5">= {</text>
+
+    <text x="30" y="80" fill="#94A3B8" font-family="Consolas, ui-monospace, monospace" font-size="11.5">role:</text>
+    <text x="72" y="80" fill="#6EE7B7" font-family="Consolas, ui-monospace, monospace" font-size="11.5">"Full-Stack Dev",</text>
+
+    <text x="30" y="102" fill="#94A3B8" font-family="Consolas, ui-monospace, monospace" font-size="11.5">frontend:</text>
+    <text x="100" y="102" fill="#FDE047" font-family="Consolas, ui-monospace, monospace" font-size="11.5">["React", "Tailwind"],</text>
+
+    <text x="30" y="124" fill="#94A3B8" font-family="Consolas, ui-monospace, monospace" font-size="11.5">backend:</text>
+    <text x="94" y="124" fill="#FDE047" font-family="Consolas, ui-monospace, monospace" font-size="11.5">["Django", "Postgres"],</text>
+
+    <text x="30" y="146" fill="#94A3B8" font-family="Consolas, ui-monospace, monospace" font-size="11.5">aiTools:</text>
+    <text x="94" y="146" fill="#6EE7B7" font-family="Consolas, ui-monospace, monospace" font-size="11.5">true,</text>
+
+    <text x="30" y="168" fill="#94A3B8" font-family="Consolas, ui-monospace, monospace" font-size="11.5">coffee:</text>
+    <text x="86" y="168" fill="#F472B6" font-family="Consolas, ui-monospace, monospace" font-size="11.5">"∞"</text>
+
+    <text x="18" y="186" fill="#94A3B8" font-family="Consolas, ui-monospace, monospace" font-size="11.5">};</text>
+  </g>
+</svg>
