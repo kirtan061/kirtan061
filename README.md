@@ -4,6 +4,9 @@
 
 <br/><br/>
 
+<a href="https://github.com/kirtan061">
+  <img src="https://img.shields.io/github/followers/kirtan061?label=Follow%20%40kirtan061&style=for-the-badge&color=22D3EE&logo=github&logoColor=white" alt="Follow kirtan061" />
+</a>
 <a href="https://www.linkedin.com/in/kirtan-kachhiya-b9351730a">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
@@ -14,6 +17,11 @@
   <img src="https://img.shields.io/badge/Stars-24%2B-1E1B4B?style=for-the-badge&logo=apachespark&logoColor=C4B5FD" alt="Stars" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=kirtan061&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS" alt="Profile Views" />
+
+<br/><br/>
+
+> **Shipping real Full-Stack & AI web tools with live interactive demos.**  
+> Explore the live apps below — if any project helps you, drop a **Star ⭐** and **Follow [@kirtan061](https://github.com/kirtan061)** for upcoming React, Django & AI builds!
 
 </div>
 
@@ -127,15 +135,19 @@
 
 ---
 
-## Connect With Me
+## Connect &amp; Support
 
 <div align="center">
 
+If you liked these live tools or open-source builds, **Follow [@kirtan061](https://github.com/kirtan061)** and **Star** your favourite repository!
+
+<br/>
+
+<a href="https://github.com/kirtan061">
+  <img src="https://img.shields.io/github/followers/kirtan061?label=Follow%20%40kirtan061&style=for-the-badge&color=22D3EE&logo=github&logoColor=white" alt="Follow on GitHub" />
+</a>
 <a href="https://www.linkedin.com/in/kirtan-kachhiya-b9351730a">
   <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-</a>
-<a href="https://github.com/kirtan061">
-  <img src="https://img.shields.io/badge/Follow_%40kirtan061-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Follow on GitHub" />
 </a>
 
 <br/><br/>
