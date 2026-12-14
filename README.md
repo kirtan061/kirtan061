@@ -30,19 +30,19 @@
         </a>
       </td>
       <td width="50%" align="center">
-        <a href="https://github.com/kirtan061?tab=repositories">
+        <a href="https://github.com/kirtan061/ai-practical-viva-generator">
           <img src="./assets/card-viva-ai.svg" alt="AI Practical Viva Generator" width="100%" />
         </a>
       </td>
     </tr>
     <tr>
       <td width="50%" align="center">
-        <a href="https://github.com/kirtan061?tab=repositories">
+        <a href="https://github.com/kirtan061/aether-mobile-cloud">
           <img src="./assets/card-aether.svg" alt="Aether Mobile Cloud" width="100%" />
         </a>
       </td>
       <td width="50%" align="center">
-        <a href="https://github.com/kirtan061?tab=repositories">
+        <a href="https://github.com/kirtan061/logistic-hub">
           <img src="./assets/card-logistic.svg" alt="Logistic Hub Platform" width="100%" />
         </a>
       </td>
