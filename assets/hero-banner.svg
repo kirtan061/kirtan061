@@ -88,8 +88,8 @@
   </text>
 
   <!-- Subtitle -->
-  <text x="50" y="182" fill="#94A3B8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16" font-weight="500">
-    Architecting React Monorepos, Django REST APIs &amp; Intelligent Web Systems
+  <text x="50" y="182" fill="#94A3B8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="15.5" font-weight="500">
+    React Monorepos  •  Django REST APIs  •  Intelligent AI Systems
   </text>
 
   <!-- Animated Terminal Prompt Pill -->

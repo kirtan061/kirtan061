@@ -71,20 +71,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kirtan061&show_icons=true&theme=tokyo_night&hide_border=true&border_radius=14&bg_color=0B1120&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1" alt="Kirtan GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirtan061&layout=compact&theme=tokyo_night&hide_border=true&border_radius=14&bg_color=0B1120&title_color=22D3EE&text_color=CBD5E1" alt="Top Languages" height="175" />
-</div>
-
-<br/>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com/?user=kirtan061&theme=tokyonight&hide_border=true&border_radius=14&background=0B1120&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kirtan061&theme=tokyo-night&bg_color=0B1120&color=22D3EE&line=A78BFA&point=34D399&area=true&hide_border=true" alt="Contribution Activity Graph" width="100%" />
 </div>
 
 ---
