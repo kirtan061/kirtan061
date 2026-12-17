@@ -1,0 +1,31 @@
+<svg width="430" height="162" viewBox="0 0 430 162" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgp4" x1="0" y1="0" x2="430" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A121C"/>
+      <stop offset="100%" stop-color="#0F1F2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="430" height="162" rx="16" fill="url(#bgp4)" stroke="#0D9488" stroke-opacity="0.65" stroke-width="1.5"/>
+  <circle cx="26" cy="30" r="5.5" fill="#14B8A6">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="35" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16.5" font-weight="800">
+    CyberShield Security Lab
+  </text>
+  <rect x="314" y="18" width="96" height="22" rx="11" fill="#042F2E" stroke="#14B8A6" stroke-opacity="0.7"/>
+  <text x="362" y="32.5" text-anchor="middle" fill="#5EEAD4" font-family="Consolas, ui-monospace, monospace" font-size="10.5" font-weight="700">
+    LIVE APP ↗
+  </text>
+  <text x="22" y="65" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5">
+    Client-side Web Crypto workbench: JWT alg:none &amp; HS256 audit,
+  </text>
+  <text x="22" y="84" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5">
+    entropy &amp; CSPRNG generator, SHA/HMAC, and HTTP header grader.
+  </text>
+  <g transform="translate(22, 114)" font-family="Consolas, ui-monospace, monospace" font-size="11" font-weight="700">
+    <rect x="0" y="0" width="96" height="24" rx="6" fill="#042F2E" stroke="#14B8A6" stroke-opacity="0.4"/><text x="48" y="16" text-anchor="middle" fill="#5EEAD4">WebCrypto</text>
+    <rect x="104" y="0" width="60" height="24" rx="6" fill="#042F2E" stroke="#14B8A6" stroke-opacity="0.4"/><text x="134" y="16" text-anchor="middle" fill="#5EEAD4">JWT</text>
+    <rect x="172" y="0" width="84" height="24" rx="6" fill="#1E293B" stroke="#475569"/><text x="214" y="16" text-anchor="middle" fill="#E2E8F0">Security</text>
+    <rect x="264" y="0" width="58" height="24" rx="6" fill="#1E293B" stroke="#475569"/><text x="293" y="16" text-anchor="middle" fill="#7DD3FC">React</text>
+  </g>
+</svg>

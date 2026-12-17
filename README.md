@@ -43,15 +43,26 @@
         </a>
       </td>
     </tr>
-    <tr>
       <td width="50%" align="center">
         <a href="https://kirtan061.github.io/api-studio-playground/">
           <img src="./assets/card-apistudio.svg" alt="API Studio Playground" width="100%" />
         </a>
       </td>
       <td width="50%" align="center">
+        <a href="https://kirtan061.github.io/cybershield-security-lab/">
+          <img src="./assets/card-cybershield.svg" alt="CyberShield Security Lab" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
         <a href="https://kirtan061.github.io/aether-mobile-cloud/">
           <img src="./assets/card-aether.svg" alt="Aether Mobile Cloud" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/kirtan061?tab=repositories">
+          <img src="https://img.shields.io/badge/Live_Web_Apps-5_Deployed-%E2%86%92-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="5 Live Web Apps" />
         </a>
       </td>
     </tr>
@@ -93,6 +104,7 @@
 
 | Project | Stack | Source | Live Demo |
 | :--- | :--- | :--- | :--- |
+| **CyberShield Security Lab** | React, Web Crypto API, JWT | [Repo](https://github.com/kirtan061/cybershield-security-lab) | [Live App](https://kirtan061.github.io/cybershield-security-lab/) |
 | **DevPulse AI PR Reviewer** | React, Vite, Python, FastAPI | [Repo](https://github.com/kirtan061/devpulse-ai-reviewer) | [Live App](https://kirtan061.github.io/devpulse-ai-reviewer/) |
 | **FinSight Wealth Tracker** | React, Vite, Tailwind CSS | [Repo](https://github.com/kirtan061/finsight-wealth-tracker) | [Live App](https://kirtan061.github.io/finsight-wealth-tracker/) |
 | **API Studio Playground** | React, REST, JSON, cURL | [Repo](https://github.com/kirtan061/api-studio-playground) | [Live App](https://kirtan061.github.io/api-studio-playground/) |
