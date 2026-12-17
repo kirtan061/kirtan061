@@ -62,8 +62,8 @@
         </a>
       </td>
       <td width="50%" align="center">
-        <a href="https://github.com/kirtan061?tab=repositories">
-          <img src="https://img.shields.io/badge/Live_Web_Apps-5_Deployed_%E2%86%92-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="5 Live Web Apps" />
+        <a href="https://kirtan061.github.io/passdrive/">
+          <img src="https://img.shields.io/badge/Live_Web_Apps-6_Deployed_%E2%86%92-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="6 Live Web Apps" />
         </a>
       </td>
     </tr>
@@ -110,7 +110,7 @@
 | **FinSight Wealth Tracker** | React, Vite, Tailwind CSS | [Repo](https://github.com/kirtan061/finsight-wealth-tracker) | [Live App](https://kirtan061.github.io/finsight-wealth-tracker/) |
 | **API Studio Playground** | React, REST, JSON, cURL | [Repo](https://github.com/kirtan061/api-studio-playground) | [Live App](https://kirtan061.github.io/api-studio-playground/) |
 | **Aether Mobile Cloud** | HTML5, CSS3, JS, ADB | [Repo](https://github.com/kirtan061/aether-mobile-cloud) | [Live App](https://kirtan061.github.io/aether-mobile-cloud/) |
-| **PassDrive Academy** | React Monorepo, Django, PostgreSQL | [Repo](https://github.com/kirtan061/passdrive) | Full-Stack |
+| **PassDrive Academy** | React Monorepo, Django, PostgreSQL | [Repo](https://github.com/kirtan061/passdrive) | [Live Portals](https://kirtan061.github.io/passdrive/) |
 | **AI Practical Viva** | Python, AI/LLM, React + TS | [Repo](https://github.com/kirtan061/ai-practical-viva-generator) | Full-Stack |
 | **Logistic Hub** | PHP 8.3, SQLite/MySQL, MVC | [Repo](https://github.com/kirtan061/logistic-hub) | Full-Stack |
 
