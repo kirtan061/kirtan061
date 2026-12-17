@@ -43,6 +43,7 @@
         </a>
       </td>
     </tr>
+    <tr>
       <td width="50%" align="center">
         <a href="https://kirtan061.github.io/api-studio-playground/">
           <img src="./assets/card-apistudio.svg" alt="API Studio Playground" width="100%" />
@@ -62,7 +63,7 @@
       </td>
       <td width="50%" align="center">
         <a href="https://github.com/kirtan061?tab=repositories">
-          <img src="https://img.shields.io/badge/Live_Web_Apps-5_Deployed-%E2%86%92-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="5 Live Web Apps" />
+          <img src="https://img.shields.io/badge/Live_Web_Apps-5_Deployed_%E2%86%92-0D9488?style=for-the-badge&logo=githubpages&logoColor=white" alt="5 Live Web Apps" />
         </a>
       </td>
     </tr>
