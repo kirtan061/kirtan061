@@ -1,0 +1,42 @@
+<svg width="430" height="162" viewBox="0 0 430 162" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="bpgrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#142033" stroke-opacity="0.08" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="hatch" width="6" height="6" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1D4ED8" stroke-opacity="0.35" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="430" height="162" rx="10" fill="#F4F1EA" stroke="#142033" stroke-width="2"/>
+  <rect width="430" height="162" rx="10" fill="url(#bpgrid)"/>
+
+  <text x="22" y="34" fill="#142033" font-family="Georgia, Cambria, serif" font-size="18" font-weight="700">
+    CIDRForge
+  </text>
+  <text x="116" y="33" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+    RFC 1918 · VLSM
+  </text>
+  <rect x="318" y="18" width="90" height="22" rx="2" fill="#142033"/>
+  <text x="363" y="32.5" text-anchor="middle" fill="#F4F1EA" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600">
+    LIVE APP ↗
+  </text>
+
+  <text x="22" y="64" fill="#334155" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5">
+    IPv4 subnet drafting sheet with AWS 5-IP reserve,
+  </text>
+  <text x="22" y="83" fill="#334155" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5">
+    peering overlap check &amp; Terraform / Nginx ACL export.
+  </text>
+
+  <!-- Mini blueprint elevation bar -->
+  <g transform="translate(22, 102)">
+    <rect x="0" y="0" width="386" height="18" fill="#E6E2D8" stroke="#142033" stroke-width="1.2"/>
+    <rect x="0" y="0" width="92" height="18" fill="#1E3A5F" stroke="#142033" stroke-width="1"/>
+    <rect x="92" y="0" width="52" height="18" fill="url(#hatch)" stroke="#142033" stroke-width="1"/>
+    <rect x="144" y="0" width="28" height="18" fill="#CBD5E1" stroke="#142033" stroke-width="1"/>
+  </g>
+
+  <g transform="translate(22, 140)" font-family="ui-monospace, Consolas, monospace" font-size="10.5" fill="#475569">
+    <text x="0" y="4">32-bit Bitwise · Terraform HCL · Nginx ACL</text>
+  </g>
+</svg>

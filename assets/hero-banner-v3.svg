@@ -1,0 +1,42 @@
+<svg width="1000" height="220" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="220" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect width="1000" height="220" rx="14" fill="url(#grid)"/>
+
+  <!-- Subtle top accent bar -->
+  <rect x="0" y="0" width="1000" height="3" rx="1.5" fill="#E89B2D" fill-opacity="0.85"/>
+
+  <!-- Left editorial typography -->
+  <text x="52" y="68" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2.2">
+    @KIRTAN061  ·  VADODARA, INDIA
+  </text>
+
+  <text x="52" y="122" fill="#F0F6FC" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">
+    Kirtan Kachhiya
+  </text>
+
+  <text x="52" y="156" fill="#C9D1D9" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif" font-size="17" font-weight="400">
+    Full-Stack &amp; Backend Developer · Python / Django Intern @ BrainyBeam InfoTech
+  </text>
+
+  <g transform="translate(52, 176)" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" fill="#8B949E">
+    <text x="0" y="14">Python · Django · FastAPI · PostgreSQL · React · TypeScript · Docker · Linux</text>
+  </g>
+
+  <!-- Right subtle status block -->
+  <g transform="translate(748, 56)">
+    <rect width="200" height="108" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="16" y="26" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" letter-spacing="1.4">CURRENT FOCUS</text>
+    <line x1="16" y1="36" x2="184" y2="36" stroke="#21262D" stroke-width="1"/>
+    <circle cx="21" cy="56" r="3.5" fill="#3FB950"/>
+    <text x="33" y="60" fill="#E6EDF3" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5" font-weight="500">Django &amp; REST APIs</text>
+    <circle cx="21" cy="76" r="3.5" fill="#E89B2D"/>
+    <text x="33" y="80" fill="#E6EDF3" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5" font-weight="500">Browser DevTools</text>
+    <circle cx="21" cy="96" r="3.5" fill="#58A6FF"/>
+    <text x="33" y="100" fill="#E6EDF3" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5" font-weight="500">AppSec &amp; Networking</text>
+  </g>
+</svg>
