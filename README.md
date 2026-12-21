@@ -4,12 +4,8 @@
 
 <br/><br/>
 
-<a href="https://github.com/kirtan061">
-  <img src="https://img.shields.io/github/followers/kirtan061?label=Followers&amp;style=flat-square&amp;color=0D1117&amp;labelColor=21262D&amp;logo=github" alt="GitHub Followers" />
-</a>
-<a href="https://www.linkedin.com/in/kirtan-kachhiya-b9351730a">
-  <img src="https://img.shields.io/badge/LinkedIn-kirtan--kachhiya-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
-</a>
+<a href="https://github.com/kirtan061"><img src="https://img.shields.io/github/followers/kirtan061?label=Followers&amp;style=flat-square&amp;color=0D1117&amp;labelColor=21262D&amp;logo=github" alt="GitHub Followers" /></a>
+<a href="https://www.linkedin.com/in/kirtan-kachhiya-b9351730a"><img src="https://img.shields.io/badge/LinkedIn-kirtan--kachhiya-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 <img src="https://komarev.com/ghpvc/?username=kirtan061&amp;style=flat-square&amp;color=21262D&amp;label=Profile+Views" alt="Profile Views" />
 
 </div>

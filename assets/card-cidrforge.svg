@@ -13,7 +13,7 @@
   <text x="22" y="34" fill="#142033" font-family="Georgia, Cambria, serif" font-size="18" font-weight="700">
     CIDRForge
   </text>
-  <text x="116" y="33" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+  <text x="140" y="33" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
     RFC 1918 · VLSM
   </text>
   <rect x="318" y="18" width="90" height="22" rx="2" fill="#142033"/>
