@@ -27,7 +27,7 @@ Full-stack developer based in Vadodara, India — currently working as a Python 
         </a>
       </td>
       <td width="50%" align="center">
-        <a href="https://kirtan061.github.io/archlens-diagram-studio/">
+        <a href="https://archlens-diagram-studio.vercel.app/">
           <img src="./assets/card-archlens.svg" alt="ArchLens Diagram Studio" width="100%" />
         </a>
       </td>
@@ -66,7 +66,7 @@ Full-stack developer based in Vadodara, India — currently working as a Python 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **PassDrive UK** | Multi-portal driving school platform (public site, pupil, instructor, admin) with bookings and progress tracking | React Monorepo, Django DRF, PostgreSQL | [Source](https://github.com/kirtan061/passdrive) · [Live](https://kirtan061.github.io/passdrive/) |
-| **ArchLens Diagram Studio** | Parses codebases into DFD, ER, UML, Sequence, and architecture diagrams | React, Vite, Mermaid, Static AST | Private · [Live](https://kirtan061.github.io/archlens-diagram-studio/) |
+| **ArchLens Diagram Studio** | Parses codebases into DFD, ER, UML, Sequence, and architecture diagrams | React, Vite, Mermaid, Static AST | Private · [Vercel](https://archlens-diagram-studio.vercel.app/) · [GH Pages](https://kirtan061.github.io/archlens-diagram-studio/) |
 | **CronPulse** | Darkroom cron console with live UTC/IST clocks, 24h collision matrix, minute drilldown, and staggering | React, Vite, `Intl` TZ, Node Tests | [Source](https://github.com/kirtan061/cronpulse-schedule-studio) · [Live](https://kirtan061.github.io/cronpulse-schedule-studio/) |
 | **CIDRForge** | Parchment IPv4 VLSM drafting sheet with peering overlap checks and Terraform / Nginx ACL / Markdown exports | React, Vite, 32-bit Bitwise Math | [Source](https://github.com/kirtan061/cidrforge-subnet-planner) · [Live](https://kirtan061.github.io/cidrforge-subnet-planner/) |
 | **CyberShield** | Browser OSINT &amp; AppSec workbench (DoH, RDAP, OSV CVE lookup, JWT audit, Web Crypto AES-256-GCM) | React, Vite, Web Crypto API | [Source](https://github.com/kirtan061/cybershield-security-lab) · [Live](https://kirtan061.github.io/cybershield-security-lab/) |
